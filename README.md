@@ -1,7 +1,7 @@
 <div align="left">
   <sub>
     ⚙️ <b>Automatically Updated Content</b> | 
-    <i>Last synced: 2026-12-07 21:51 UTC</i> | Power by <a href="https://github.com/leoweyr/github-profile-readme-postprocessor">leoweyr/github-profile-readme-postprocessor</a>.
+    <i>Last synced: 2026-12-08 21:51 UTC</i> | Power by <a href="https://github.com/leoweyr/github-profile-readme-postprocessor">leoweyr/github-profile-readme-postprocessor</a>.
   </sub>
 </div>
 
@@ -17,11 +17,11 @@ I am focused on architecting a Company of One — an ambitious organizational pa
 <img width="50%" align="right" src="https://github-readme-stats-ten-gilt.vercel.app/api?username=leoweyr&show_icons=true&icon_color=0078e7&title_color=0078e7">
 <img width="50%" align="right" src="https://github-readme-stats-silk-sigma-45.vercel.app/api/top-langs/?username=leoweyr&layout=compact&hide_border=true&hide=html,css">
 
-<code>api-gateway</code> <code>agent-guidance</code> <code>ai-agent-skill</code> <code>ai-agents</code> <code>standards</code> <code>ai-agents-automation</code> <code>agent-skills</code> <code>ai-agent</code> <code>specification</code> <code>postgresql</code> <code>vendor</code> <code>automation</code> <code>apache-apisix</code> <code>wsl</code> <code>bootstrap</code> <code>taskfile</code> <code>cybernetics</code> <code>atlas</code> <code>alibaba-cloud</code> <code>server-management</code> <code>security-group-rules</code> <code>gitops</code> <code>devops</code> <code>infrastructure-as-code</code> <code>shell</code> <code>vpc</code> <code>ansible</code> <code>docker</code> <code>cloud-native</code> <code>shadow-profiles</code> <code>user-profiling</code> <code>iam</code> <code>behavioral-tracking</code> <code>zero-trust</code> <code>crm</code> <code>ai-gents</code> <code>agent-self-improvement</code> <code>agent-harness</code> <code>collective-intelligence</code> <code>knowledge-reuse</code>
+<code>api-gateway</code> <code>ai-agents-automation</code> <code>ai-agent</code> <code>agent-guidance</code> <code>ai-agent-skill</code> <code>agent-skills</code> <code>standards</code> <code>specification</code> <code>ai-agents</code> <code>postgresql</code> <code>alibaba-cloud</code> <code>cybernetics</code> <code>taskfile</code> <code>docker</code> <code>infrastructure-as-code</code> <code>vpc</code> <code>server-management</code> <code>ansible</code> <code>apache-apisix</code> <code>atlas</code> <code>vendor</code> <code>automation</code> <code>devops</code> <code>wsl</code> <code>shell</code> <code>gitops</code> <code>security-group-rules</code> <code>bootstrap</code> <code>user-profiling</code> <code>behavioral-tracking</code> <code>shadow-profiles</code> <code>iam</code> <code>crm</code> <code>zero-trust</code> <code>cloud-native</code> <code>ai-gents</code> <code>agent-self-improvement</code> <code>agent-harness</code> <code>collective-intelligence</code> <code>knowledge-reuse</code>
 
 ## 🚀 Contribution
 
-<!-- LATEST_ACTIVITY: 2026-12-07T13:39:07Z -->
+<!-- LATEST_ACTIVITY: 2026-12-08T17:46:20Z -->
 ### 📜 Specification
 
 - **Project: B** `Private` — A living library of specifications and standards that guide AI agents toward more disciplined engineering practices.
@@ -55,18 +55,26 @@ I am focused on architecting a Company of One — an ambitious organizational pa
 
 <!-- LATEST_ACTIVITY_END -->
 
-<!-- LATEST_ACTIVITY: 2026-02-20T15:38:41Z -->
+<!-- LATEST_ACTIVITY: 2026-07-28T15:00:49Z -->
 ### ⚙️ Wheel
 
-- **Project: WNPOEA** `Private`
+- **[go-intranet-zero-trust](https://github.com/leoweyr/go-intranet-zero-trust)** `Owned` — Make every intranet call prove itself, directional HKDF keys, canonical authentication envelopes, HMAC-SHA256 request signing, and header-safe transport.
 
-  📈 **Past Year:** 1 Commits
+  📈 **Past Year:** 5 Commits
 
-- **[react-layers-manager](https://github.com/leoweyr/react-layers-manager)** `Owned` — 📚 Manage layers and z-index in React applications effectively
+  ✨ **Latest:** [feat: add intranet requester and receiver](https://github.com/leoweyr/go-intranet-zero-trust/commit/2b6893b7371f23ebabcaf262a2d606436bccfc9d) (4 months ago)
 
-  📈 **Past Year:** 3 Commits
+- **[keycutter](https://github.com/leoweyr/keycutter)** `Owned` — One spec, every language — context-aware credential architecture for generating and verifying structured tokens with byte-identical layout and CRC32 tail checksums.
 
-  📌 **Latest:** [build: configure rollup to compile from typescript source files](https://github.com/leoweyr/react-layers-manager/commit/6717d079c7c9dfd0e5cf2738df4d5405ac7965ec) (11 months ago)
+  📈 **Past Year:** 24 Commits | 1 Pull Requests
+
+  📝 **Latest:** [docs: add cli version badge](https://github.com/leoweyr/keycutter/commit/61a8dee692c86d3bad1d86a7b3b5a784f90d270e) (5 months ago)
+
+- **[legacy-script-engine-scaffold](https://github.com/leoweyr/legacy-script-engine-scaffold)** `Owned` — A utility for assisting in the development of Legacy Script Engine plugins, supporting a native development experience on the Node.js platform.
+
+  📈 **Past Year:** 5 Commits | 1 Pull Requests
+
+  📌 **Latest:** [Merge pull request #8 from leoweyr/dependabot/npm_and_yarn/lodash-4.18.1](https://github.com/leoweyr/legacy-script-engine-scaffold/commit/510c71fc16b653e09999f72724fe328d7db71336) (6 months ago)
 
 <!-- LATEST_ACTIVITY_END -->
 
