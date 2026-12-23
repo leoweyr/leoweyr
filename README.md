@@ -1,7 +1,7 @@
 <div align="left">
   <sub>
     ⚙️ <b>Automatically Updated Content</b> | 
-    <i>Last synced: 2026-12-22 21:51 UTC</i> | Power by <a href="https://github.com/leoweyr/github-profile-readme-postprocessor">leoweyr/github-profile-readme-postprocessor</a>.
+    <i>Last synced: 2026-12-23 21:51 UTC</i> | Power by <a href="https://github.com/leoweyr/github-profile-readme-postprocessor">leoweyr/github-profile-readme-postprocessor</a>.
   </sub>
 </div>
 
@@ -17,12 +17,16 @@ I am focused on architecting a Company of One — an ambitious organizational pa
 <img width="50%" align="right" src="https://github-readme-stats-ten-gilt.vercel.app/api?username=leoweyr&show_icons=true&icon_color=0078e7&title_color=0078e7">
 <img width="50%" align="right" src="https://github-readme-stats-silk-sigma-45.vercel.app/api/top-langs/?username=leoweyr&layout=compact&hide_border=true&hide=html,css">
 
-<code>standards</code> <code>ai-agent-skill</code> <code>specification</code> <code>agent-skills</code> <code>ai-agents-automation</code> <code>agent-guidance</code> <code>ai-agents</code> <code>ai-agent</code> <code>api-gateway</code> <code>postgresql</code> <code>ai-gents</code> <code>collective-intelligence</code> <code>agent-harness</code> <code>knowledge-reuse</code> <code>mcp-server</code> <code>agent-self-improvement</code> <code>cloud-native</code> <code>zero-trust</code> <code>shadow-profiles</code> <code>iam</code> <code>crm</code> <code>behavioral-tracking</code> <code>user-profiling</code> <code>library</code> <code>docker</code> <code>devops</code> <code>security-group-rules</code> <code>bootstrap</code> <code>gitops</code> <code>alibaba-cloud</code> <code>vendor</code> <code>cybernetics</code> <code>taskfile</code> <code>ansible</code> <code>wsl</code> <code>apache-apisix</code> <code>infrastructure-as-code</code> <code>shell</code> <code>automation</code> <code>vpc</code>
+<code>specification</code> <code>agent-guidance</code> <code>ai-agents</code> <code>standards</code> <code>ai-agent-skill</code> <code>ai-agent</code> <code>ai-agents-automation</code> <code>agent-skills</code> <code>api-gateway</code> <code>agent-self-improvement</code> <code>ai-gents</code> <code>knowledge-reuse</code> <code>collective-intelligence</code> <code>mcp-server</code> <code>agent-harness</code> <code>postgresql</code> <code>library</code> <code>behavioral-tracking</code> <code>shadow-profiles</code> <code>crm</code> <code>user-profiling</code> <code>cloud-native</code> <code>iam</code> <code>zero-trust</code> <code>cdc</code> <code>sidecar</code> <code>webhook</code> <code>event-driven</code> <code>outbox-pattern</code> <code>serverless-triggers</code> <code>vendor</code> <code>automation</code> <code>atlas</code> <code>devops</code> <code>docker</code> <code>gitops</code> <code>infrastructure-as-code</code> <code>shell</code> <code>cybernetics</code> <code>security-group-rules</code>
 
 ## 🚀 Contribution
 
-<!-- LATEST_ACTIVITY: 2026-04-04T06:38:39Z -->
+<!-- LATEST_ACTIVITY: 2026-12-23T15:01:25Z -->
 ### 📜 Specification
+
+- **Project: B** `Private` — A living library of specifications and standards that guide AI agents toward more disciplined engineering practices.
+
+  📈 **Past Day:** 2 Commits
 
 - **[todo-requirement-blueprint-spec](https://github.com/leoweyr/todo-requirement-blueprint-spec)** `Owned` — A declarative, executable blueprint specification that eradicates over-engineering by aligning business strategy with system architecture through a strict Demand-Pull model.
 
@@ -32,17 +36,63 @@ I am focused on architecting a Company of One — an ambitious organizational pa
 
 <!-- LATEST_ACTIVITY_END -->
 
-<!-- LATEST_ACTIVITY: 0001-01-01T00:00:00Z -->
-### ⚡ Features
+<!-- LATEST_ACTIVITY: 2026-12-22T16:07:14Z -->
+### ⚙️ Wheel
+
+- **[go-http-api-contract-io](https://github.com/leoweyr/go-http-api-contract-io)** `Owned` — Consistent HTTP request and response handling for Go servers and clients, with strict JSON decoding, DTO-based validation, and standardized API errors.
+
+  📈 **Past Week:** 2 Commits
+
+  ✨ **Latest:** [feat(middleware): add panic recoverer](https://github.com/leoweyr/go-http-api-contract-io/commit/a1336dbe981aa1a10c059393c1777993707a783d) (1 day ago)
+
+- **Project: G** `Private` — The bootstrap trigger to initialize an automated cybernetic organization.
+
+  📈 **Past Month:** 21 Commits
+
+- **[go-event-sourcing](https://github.com/leoweyr/go-event-sourcing)** `Owned` — The event sourcing core for Go backend services, drop in causal event envelopes, optimistic-locked aggregates, and built-in idempotency.
+
+  📈 **Past Month:** 2 Commits
+
+  📝 **Latest:** [docs(envelope): move ordered event watermark guarantee to a dedicated sequencer](https://github.com/leoweyr/go-event-sourcing/commit/1d718642d521d928d01999c43b7650850165859d) (1 week ago)
 
 <!-- LATEST_ACTIVITY_END -->
 
-<!-- LATEST_ACTIVITY: 0001-01-01T00:00:00Z -->
+<!-- LATEST_ACTIVITY: 2026-12-20T10:16:31Z -->
 ### 📦️ Product
 
+- **Project: H** `Private` `Owned` — A harness-agnostic MCP server serving as a foundation for continuous agent improvement through shared specifications, transferable methodologies, and reusable tools.
+
+  📈 **Past Week:** 8 Commits
+
+- **Project: P** `Private` `Owned` — Cloud-native API gateway IAM middleware enforcing zero-trust auth & dynamic RBAC/ABAC. It simultaneously powers CRM via real-time shadow profiling, behavior tracking, and multi-dimensional user analysis.
+
+  📈 **Past Month:** 18 Commits
+
+- **[todo-requirement-blueprint-painter](https://github.com/leoweyr/todo-requirement-blueprint-painter)** `Owned` — A bidirectional visual editor for TODO Requirement Blueprints. Render YAML into interactive graphs, mutate architecture visually, and sync back to code.
+
+  📈 **Past Month:** 1 Commits
+
+  🤖 **Latest:** [ci: upgrade release automation to leoweyr/github-release-workflow v2](https://github.com/leoweyr/todo-requirement-blueprint-painter/commit/0427ad46445a7fb5ab6d6bbf1cfb8c29b663db3d) (1 week ago)
+
 <!-- LATEST_ACTIVITY_END -->
 
-<!-- LATEST_ACTIVITY: 0001-01-01T00:00:00Z -->
-### ⚙️ Wheel
+<!-- LATEST_ACTIVITY: 2026-12-17T15:07:32Z -->
+### ⚡ Features
+
+- **[dsh-teamo-effect](https://github.com/SDQ2006/dsh-teamo-effect)** — DSH 插件：为 DeepSeek Harness 提供 Teamo 效果，支持通过 dsh plugin 命令安装。A DSH (DeepSeek Harness) plugin that adds Teamo effects.
+
+  📈 **Past Week:** 1 Pull Requests
+
+  🔀 **Latest:** [修复 GitHub 仓库无法被 DSH 直接导入的问题](https://github.com/SDQ2006/dsh-teamo-effect/pull/1) (6 days ago)
+
+- **[dsh-teamo-effect](https://github.com/leoweyr/dsh-teamo-effect)** `Owned` — A DeepSeek Harness plugin that lets users select the reasoning effort for models offered by TeamoRouter.
+
+  📈 **Past Week:** 1 Commits
+
+  🐛 **Latest:** [fix: make the GitHub repository installable as a DSH bundle](https://github.com/leoweyr/dsh-teamo-effect/commit/fda13193a886b6f582eb691dc78d20b5c69a9e50) (6 days ago)
+
+- **Project: POR** `Private` `Owned` — A blazing-fast PostgreSQL Outbox dispatcher. Listens to pg_notify, powers your Webhooks, and ensures zero-loss event delivery.
+
+  📈 **Past Month:** 10 Commits
 
 <!-- LATEST_ACTIVITY_END -->
