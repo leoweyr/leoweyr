@@ -1,7 +1,7 @@
 <div align="left">
   <sub>
     ⚙️ <b>Automatically Updated Content</b> | 
-    <i>Last synced: 2026-12-28 21:51 UTC</i> | Power by <a href="https://github.com/leoweyr/github-profile-readme-postprocessor">leoweyr/github-profile-readme-postprocessor</a>.
+    <i>Last synced: 2026-12-29 21:51 UTC</i> | Power by <a href="https://github.com/leoweyr/github-profile-readme-postprocessor">leoweyr/github-profile-readme-postprocessor</a>.
   </sub>
 </div>
 
@@ -17,11 +17,32 @@ I am focused on architecting a Company of One — an ambitious organizational pa
 <img width="50%" align="right" src="https://github-readme-stats-ten-gilt.vercel.app/api?username=leoweyr&show_icons=true&icon_color=0078e7&title_color=0078e7">
 <img width="50%" align="right" src="https://github-readme-stats-silk-sigma-45.vercel.app/api/top-langs/?username=leoweyr&layout=compact&hide_border=true&hide=html,css">
 
-<code>agent-guidance</code> <code>ai-agent-skill</code> <code>ai-agents</code> <code>ai-agents-automation</code> <code>standards</code> <code>specification</code> <code>ai-agent</code> <code>agent-skills</code> <code>react</code> <code>webgl</code> <code>vite</code> <code>threejs</code> <code>teaser</code> <code>creative-coding</code> <code>interactive-3d</code> <code>web-audio</code> <code>glsl</code> <code>typescript</code> <code>spatial-audio</code> <code>api-gateway</code> <code>postgresql</code> <code>iam</code> <code>behavioral-tracking</code> <code>user-profiling</code> <code>zero-trust</code> <code>crm</code> <code>shadow-profiles</code> <code>cloud-native</code> <code>sidecar</code> <code>outbox-pattern</code> <code>serverless-triggers</code> <code>event-driven</code> <code>webhook</code> <code>cdc</code> <code>library</code> <code>agent-self-improvement</code> <code>ai-gents</code> <code>mcp-server</code> <code>agent-harness</code> <code>knowledge-reuse</code>
+<code>agent-skills</code> <code>ai-agent-skill</code> <code>specification</code> <code>ai-agent</code> <code>standards</code> <code>agent-guidance</code> <code>ai-agents-automation</code> <code>ai-agents</code> <code>typescript</code> <code>react</code> <code>spatial-audio</code> <code>vite</code> <code>threejs</code> <code>web-audio</code> <code>glsl</code> <code>creative-coding</code> <code>interactive-3d</code> <code>webgl</code> <code>teaser</code> <code>postgresql</code> <code>api-gateway</code> <code>serverless-triggers</code> <code>cdc</code> <code>sidecar</code> <code>event-driven</code> <code>outbox-pattern</code> <code>webhook</code> <code>iam</code> <code>crm</code> <code>shadow-profiles</code> <code>cloud-native</code> <code>behavioral-tracking</code> <code>user-profiling</code> <code>zero-trust</code> <code>library</code> <code>ai-gents</code> <code>agent-harness</code> <code>knowledge-reuse</code> <code>agent-self-improvement</code> <code>mcp-server</code>
 
 ## 🚀 Contribution
 
-<!-- LATEST_ACTIVITY: 2026-12-28T06:07:36Z -->
+<!-- LATEST_ACTIVITY: 2026-12-29T06:31:40Z -->
+### ⚙️ Wheel
+
+- **Project: G** `Private` — The bootstrap trigger to initialize an automated cybernetic organization.
+
+  📈 **Past Day:** 2 Commits
+
+- **[go-event-sourcing](https://github.com/leoweyr/go-event-sourcing)** `Owned` — The event sourcing core for Go backend services, drop in causal event envelopes, optimistic-locked aggregates, and built-in idempotency.
+
+  📈 **Past Week:** 2 Commits
+
+  ♻️ **Latest:** [refactor!: replace boolean persistence status returns with sentinel errors and affected row counts](https://github.com/leoweyr/go-event-sourcing/commit/4fa5401ce52c41ba4e6c728e4f42b1c2896992a9) (1 day ago)
+
+- **[go-http-api-contract-io](https://github.com/leoweyr/go-http-api-contract-io)** `Owned` — Consistent HTTP request and response handling for Go servers and clients, with strict JSON decoding, DTO-based validation, and standardized API errors.
+
+  📈 **Past Month:** 2 Commits
+
+  ✨ **Latest:** [feat(middleware): add panic recoverer](https://github.com/leoweyr/go-http-api-contract-io/commit/a1336dbe981aa1a10c059393c1777993707a783d) (1 week ago)
+
+<!-- LATEST_ACTIVITY_END -->
+
+<!-- LATEST_ACTIVITY: 2026-12-29T03:53:25Z -->
 ### 📜 Specification
 
 - **Project: B** `Private` — A living library of specifications and standards that guide AI agents toward more disciplined engineering practices.
@@ -33,29 +54,6 @@ I am focused on architecting a Company of One — an ambitious organizational pa
   📈 **Past Year:** 9 Commits
 
   📝 **Latest:** [docs: introduce @todo-requirement-blueprint/engine](https://github.com/leoweyr/todo-requirement-blueprint-spec/commit/547f1462cb63783c3d6d5797f9555818638591bc) (8 months ago)
-
-<!-- LATEST_ACTIVITY_END -->
-
-<!-- LATEST_ACTIVITY: 2026-04-06T12:36:49Z -->
-### ⚙️ Wheel
-
-- **[todo-requirement-blueprint-template](https://github.com/leoweyr/todo-requirement-blueprint-template)** `Owned` — This is a template repository for creating TODO Requirement Blueprint (TRB) project.
-
-  📈 **Past Year:** 4 Commits
-
-  🤖 **Latest:** [ci: add release workflows](https://github.com/leoweyr/todo-requirement-blueprint-template/commit/8dbca964d905ebc3523197d2e254bfb0993b6a4e) (8 months ago)
-
-- **[todo-requirement-blueprint-engine](https://github.com/leoweyr/todo-requirement-blueprint-engine)** `Owned` — A TODO Requirement Blueprint (TRB) engine with a domain object pool and built-in serialization / deserialization.
-
-  📈 **Past Year:** 6 Commits
-
-  🤖 **Latest:** [ci(publish-release): support bump TRB project node version](https://github.com/leoweyr/todo-requirement-blueprint-engine/commit/9a80ab2537b53fa6f1b13b44755f724245a2d29e) (8 months ago)
-
-- **[todo-requirement-blueprint-domain](https://github.com/leoweyr/todo-requirement-blueprint-domain)** `Owned` — TypeScript domain models for TODO Requirement Blueprint (TRB).
-
-  📈 **Past Year:** 6 Commits
-
-  🤖 **Latest:** [ci: power npm publish by leoweyr/github-release-workflow](https://github.com/leoweyr/todo-requirement-blueprint-domain/commit/e3d1b89e19b8c64eeedfd518569ef299965231c9) (8 months ago)
 
 <!-- LATEST_ACTIVITY_END -->
 
